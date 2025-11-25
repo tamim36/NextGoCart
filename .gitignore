@@ -1,0 +1,101 @@
+# ============================================
+# Global
+# ============================================
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# ============================================
+# Node / PNPM / Turborepo
+# ============================================
+node_modules/
+.pnpm-store/
+.pnpm-debug.log
+
+# Turbo build cache
+.turbo/
+
+# Dist / build outputs
+dist/
+build/
+out/
+.next/
+.next-old/
+next-env.d.ts
+
+# Coverage
+coverage/
+
+# ============================================
+# Next.js Specific
+# ============================================
+# Static build export
+out/
+# Generated files
+*.tsbuildinfo
+
+# ============================================
+# Go (Gin Microservice)
+# ============================================
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go workspace stuff
+vendor/
+bin/
+tmp/
+cache/
+*.prof
+
+# Go build output
+/services/**/build/
+services/**/dist/
+
+# ============================================
+# Docker
+# ============================================
+# Docker local files
+docker-data/
+docker-compose.override.yml
+
+# ============================================
+# Editor / IDE
+# ============================================
+.vscode/
+.vscode-test/
+.idea/
+*.iml
+
+# JetBrains
+*.ipr
+*.iws
+out/
+
+# ============================================
+# OS specific
+# ============================================
+# macOS
+*.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
